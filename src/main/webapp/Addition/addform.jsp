@@ -1,0 +1,21 @@
+<html>
+<head>
+<title>Addition</title>
+</head>
+
+<body>
+
+<h2>Add Two Numbers</h2>
+
+<form action="add.jsp">
+
+Number 1: <input type="text" name="n1"><br><br>
+
+Number 2: <input type="text" name="n2"><br><br>
+
+<input type="submit" value="Add">
+
+</form>
+
+</body>
+</html>
